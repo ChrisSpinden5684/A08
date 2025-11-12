@@ -1,16 +1,14 @@
 :root {
-	--accent-color: #800000;  /* could also be coded #800 */
+	--accent-color: #800000;
 	--gradient-color: #f6bb73;
 }
 
-/* reset */
 * {
 	margin: 0;
 	padding: 0;
 	box-sizing: border-box;
 }
 
-/* default styles */
 body {
 	font-family: Arial, Helvetica, sans-serif;
     font-size: calc(90% + 0.2vw);
@@ -26,7 +24,7 @@ a:focus {
 	color: var(--accent-color);
 }
 h1, h2, h3, p, ul {
-	padding: .25em 0; /* adjusted for better line height */
+	padding: .25em 0; 
 }
 h1 {
 	font-size: 150%;
@@ -66,10 +64,6 @@ header {
 		max-width: 80px;
 	}
 }
-
-/* ============================================
-   MAIN FLEXBOX LAYOUT
-   ============================================ */
 main {
 	display: flex;
 	justify-content: space-between;
@@ -77,7 +71,6 @@ main {
 	padding: 0 1em 1em;
 }
 
-/* sidebar (Guest Speakers) */
 aside {
 	flex-basis: 25%;
 	padding: 1em;
@@ -96,7 +89,6 @@ aside {
 	}
 }
 
-/* guest speaker images */
 aside img {
 	display: block;
 	margin: 0.5em 0; 
@@ -107,7 +99,6 @@ aside img {
 	max-width: 75px;
 }
 
-/* main section (Mission + Featured Speaker + Tickets) */
 section {
 	flex-basis: 75%;
 	padding: 1em;
@@ -128,7 +119,6 @@ section {
 	}
 }
 
-/* featured speaker box */
 .featured {
 	border-top: 2px solid var(--accent-color);
 	border-bottom: 2px solid var(--accent-color);
@@ -136,7 +126,6 @@ section {
 	margin-top: 1.5em;
 }
 
-/* the styles for the footer */
 footer {
 	background-color: var(--accent-color);
 
@@ -147,14 +136,10 @@ footer {
 	}
 }
 
-/* CSS class */
 .large {
 	font-size: 125%;
 }
 
-/* ============================================
-   SPEAKER PAGE STYLES
-   ============================================ */
 .speaker {
 	padding: 1em;
 
@@ -170,9 +155,6 @@ footer {
 	}
 }
 
-/* ============================================
-   RESPONSIVE DESIGN
-   ============================================ */
 @media (max-width: 700px) {
 	main {
 		flex-direction: column;
@@ -188,4 +170,5 @@ footer {
 		display: block;
 		margin: 1em auto;
 	}
+
 }
